@@ -15,9 +15,12 @@ https://www.data.go.kr/index.do
 
 
 ### [Main Logic] 
-1. RestTemplate ~/api/v1/openapi/StanRegin_Blocking
 
-2. WebClient ~/api/v1/openapi/StanRegin_NonBlocking
+DTO(Requset, Response) 구성하여 OPEN API 데이터 연동정보 Parsing
+
+v1. RestTemplate ~/api/v1/openapi/StanRegin_Blocking
+
+v2. WebClient ~/api/v1/openapi/StanRegin_NonBlocking
 
 > 스프링 5.0 에서 WebClient 사용을 권고하여 추가 구현
 
