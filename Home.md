@@ -22,7 +22,7 @@ https://www.data.go.kr/index.do
 
 2. WebClient TEST ~/api/v1/openapi/StanRegin_NonBlocking
 
-스프링 5.0 에서 WebClient 사용을 권고하여 추가 구현
+> 스프링 5.0 에서 WebClient 사용을 권고하여 추가 구현
 
 ### [Test]
 Swagger 2.0 버전 적용 
