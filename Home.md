@@ -20,7 +20,7 @@ https://www.data.go.kr/index.do
 ### [Main Logic] 
 1. RestTemplate ~/api/v1/openapi/StanRegin_Blocking
 
-2. WebClient TEST ~/api/v1/openapi/StanRegin_NonBlocking
+2. WebClient ~/api/v1/openapi/StanRegin_NonBlocking
 
 > 스프링 5.0 에서 WebClient 사용을 권고하여 추가 구현
 
