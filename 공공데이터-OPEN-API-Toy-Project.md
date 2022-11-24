@@ -18,11 +18,11 @@ https://www.data.go.kr/index.do
 
 DTO(Requset, Response) 구성하여 OPEN API 데이터 연동정보 Parsing
 
-**v1. RestTemplate **
+`v1. RestTemplate`
 
 ~/api/v1/openapi/StanRegin_Blocking
 
-**v2. WebClient **
+`v2. WebClient`
 
 ~/api/v1/openapi/StanRegin_NonBlocking
 
